@@ -349,21 +349,124 @@ footer {
   background-color: #007acc;
 }
 /* Research Outcome */
+.publication-group-label {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 20px 0 12px;
+}
 .publication-list {
+  padding-left: 22px;
+  margin: 0 0 24px;
+  color: #181818;
+}
+.publication {
+  padding-left: 2px;
+  margin-bottom: 20px;
+  break-inside: avoid;
+}
+.paper-venue {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.875rem;
+  margin-bottom: 3px;
+}
+.paper-venue > :first-child {
+  flex: none;
+}
+.venue-name::before {
+  content: "|";
+  margin-right: 8px;
+}
+.paper-status {
+  margin-left: 4px;
+  font-weight: 600;
+}
+.venue-heading {
+  display: inline-flex;
+  max-width: 100%;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 10px;
+}
+.paper-distinction {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #0075b5;
+  font-weight: 600;
+}
+.paper-award-icon {
+  width: 14px;
+  height: 18px;
+  fill: currentColor;
+  flex: none;
+}
+.publication-reference {
+  margin: 0;
+  line-height: 1.65;
+}
+.paper-title {
+  display: block;
+  font-weight: 600;
+  text-decoration: none;
+}
+.publication-reference .authors {
+  display: block;
+  color: #555;
+  font-style: italic;
+}
+.paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 4px;
+}
+.paper-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 0;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  text-decoration: none;
+}
+.paper-links svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (max-width: 600px) {
+  .paper-venue {
+    flex-direction: column;
+    gap: 0;
+  }
+  .venue-name::before {
+    content: none;
+  }
+  .venue-name,
+  .paper-title {
+    text-wrap: balance;
+  }
+  .paper-links {
+    gap: 8px 18px;
+    margin-top: 7px;
+  }
+}
+.research-resources {
   list-style: disc;
   padding-left: 20px;
   margin: 10px 0 20px 0;
   font-size: 0.9375rem;
 }
-.publication-list li {
+.research-resources li {
   padding: 8px 0;
   border-bottom: 1px solid #f0f0f0;
   line-height: 1.7;
-}
-.venue {
-  font-weight: bold;
-  color: #007acc;
-  margin-right: 4px;
 }
 h3 {
   margin: 25px 0 10px 0;
